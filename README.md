@@ -25,6 +25,23 @@ Super Nintendo emulator for Wii and GameCube by VrepliroidV, based on Snes9x TX
   configurações, com um mini player (voltar, play, pause, stop, avançar). /
   Menu music from the OGG files of `snes9xgxultimate/music`, with a mini player.
 
+## Leitor de Controles USB / USB Controller Reader
+
+**[Abrir o Leitor de Controles USB](https://vrepliroidv.github.io/GenesisPlusGX-ULTIMATE/leitor-controles-usb.html?lang=pt)** · **[Open the USB Controller Reader](https://vrepliroidv.github.io/GenesisPlusGX-ULTIMATE/leitor-controles-usb.html?lang=en)**
+
+Seu controle USB ou receptor 2.4 GHz não funciona no Wii? Abra o leitor no
+computador, no Chrome ou no Edge, plugue o receptor e siga os passos: ele lê o
+ID do controle e o que cada botão faz, e salva o resultado em um arquivo .TXT.
+Mande esse arquivo numa [issue](../../issues) para o controle ser adicionado ao
+Snes9x GX ULTIMATE e ao Genesis Plus GX ULTIMATE. Nada sai do seu computador até você mandar o arquivo.
+
+Does your USB controller or 2.4 GHz receiver not work on the Wii? Open the
+reader on a computer, in Chrome or Edge, plug the receiver in and follow the
+steps: it reads the controller's ID and what each button does, and saves the
+result in a .TXT file. Send that file in an [issue](../../issues) so the
+controller can be added to Snes9x GX ULTIMATE and Genesis Plus GX ULTIMATE. Nothing leaves your computer
+until you send the file.
+
 ## Instalação / Install
 
 Extraia o `Snes9xGXUltimate-Wii.zip` da página de
