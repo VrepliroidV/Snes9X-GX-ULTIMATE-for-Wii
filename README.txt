@@ -66,7 +66,7 @@ Update History
 - The music is read into memory again (files up to 12 MB): read from the
   card while it played, it started again from the beginning in some menus
 - Changing the sound effects volume does not change the music volume
-- Downloads: https://github.com/VrepliroidV/Snes9XGX-ULTIMATE/releases
+- Downloads: https://github.com/VrepliroidV/Snes9X-GX-ULTIMATE-for-Wii/releases
 
 ---Snes9x GX ULTIMATE 1.1.0 (VrepliroidV)---
 ---October 26 2026---
@@ -84,7 +84,7 @@ Update History
   sound of that menu
 - bg_music.ogg in the app folder is not played any more: put the music in
   the music folder
-- Downloads: https://github.com/VrepliroidV/Snes9XGX-ULTIMATE/releases
+- Downloads: https://github.com/VrepliroidV/Snes9X-GX-ULTIMATE-for-Wii/releases
 
 ---Snes9x GX ULTIMATE 1.0.0 (VrepliroidV)---
 ---October 26 2026---
@@ -97,7 +97,7 @@ Update History
   overclock, per-game settings, Auto Crop, cheats typed in the menu, USB
   controllers, region options
 - New logo and Homebrew Channel icon
-- Downloads: https://github.com/VrepliroidV/Snes9XGX-ULTIMATE/releases
+- Downloads: https://github.com/VrepliroidV/Snes9X-GX-ULTIMATE-for-Wii/releases
 
 ---Snes9x TX 1.1.3-usb.3 (VrepliroidV)---
 ---October 25 2026---
